@@ -1,0 +1,39 @@
+# =============================================================================
+# AI Session Metacognition -- .gitignore
+# =============================================================================
+
+# ─── Secrets (never commit real keys) ────────────────────────────────────────
+.config/secrets
+
+# ─── Session data (personal transcripts, not for version control) ────────────
+sessions/inbox/
+sessions/processed/
+sessions/flagged/
+
+# ─── Analysis outputs (generated, not source) ────────────────────────────────
+analysis/daily/
+analysis/weekly/
+analysis/queue/
+
+# ─── Reports (generated) ─────────────────────────────────────────────────────
+reports/
+
+# ─── Temp / state ────────────────────────────────────────────────────────────
+.tmp/
+state/
+logs/
+
+# ─── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── What IS committed ───────────────────────────────────────────────────────
+# scripts/          ← all .zsh scripts
+# prompts/          ← master analysis prompt
+# schema/           ← output schema JSON
+# docs/             ← reference markdown files
+# .config/secrets.sample  ← key template (no real values)
+# .gitignore        ← this file
